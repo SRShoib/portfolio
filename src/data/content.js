@@ -19,9 +19,9 @@ export const isTodo = (value) => value != null && value[TODO] === true;
 export const identity = {
   name: 'Md. Mehedi Hasan Shoib',
   wordmark: 'SHOIB',
-  title: 'AI/ML Engineer · Generative & Agentic AI',
+  title: 'AI/ML Engineer · Full-Stack Developer · Competitive Programmer · Generative & Agentic AI',
   tagline:
-    'I build retrieval and multi-agent AI systems that ship, backed by research in medical and agricultural computer vision.', // (draft)
+    'I build full-stack retrieval and multi-agent AI systems that ship, backed by research in medical and agricultural computer vision.', // (draft)
   badge: 'Research Assistant @ HIRL · Open to AI/ML roles',
   location: 'Dhaka, Bangladesh',
   availability: 'Open to full-time roles, on-site Dhaka or remote.',
@@ -90,7 +90,7 @@ export const projects = [
     period: 'Apr 22 – Aug 13, 2026', // when it was built (owner-provided)
     links: {
       live: 'https://enterprise-knowledge-assistant-blond.vercel.app/',
-      apiDocs: 'https://enterprise-knowledge-assistant-production-8283.up.railway.app/docs',
+      apiDocs: 'https://enterprise-knowledge-assistant-d9i5.onrender.com/docs',
       github: 'https://github.com/SRShoib/Enterprise-Knowledge-Assistant',
     },
     cover: { path: '/images/projects/enterprise-knowledge-assistant/cover.png' },
@@ -152,7 +152,7 @@ export const projects = [
       ],
       frontend: ['Next.js 14', 'React', 'TypeScript', 'Tailwind CSS'],
     },
-    deployment: 'API on Railway, frontend on Vercel, Docker Compose',
+    deployment: 'API on Render, frontend on Vercel, Docker Compose',
     // "What I'd do next": null = none, on purpose (CONTENT.md). A string or an array of strings would
     // make the case study render the section; null makes it leave the section out entirely.
     next: null,
@@ -168,7 +168,7 @@ export const projects = [
     period: 'Jun 22 – Sep 4, 2026', // when it was built (owner-provided)
     links: {
       live: 'https://multi-document-financial-contradict.vercel.app/',
-      apiDocs: 'https://multi-documentfinancialcontradictionanalyst-production.up.railway.app/docs',
+      apiDocs: 'https://multi-document-financial-contradiction.onrender.com/docs',
       github: 'https://github.com/SRShoib/multi-document_financial_contradiction_analyst',
     },
     cover: { path: '/images/projects/filing-reconciler/cover.png' },
@@ -270,7 +270,7 @@ export const projects = [
       backend: ['FastAPI', 'Python', 'LangGraph', 'Pydantic v2', 'PostgreSQL', 'Docker', 'OpenAI API'],
       frontend: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     },
-    deployment: 'API on Railway, frontend on Vercel',
+    deployment: 'API on Render, frontend on Vercel',
     next: null,
   },
 
@@ -742,7 +742,7 @@ export const about = {
   experience: {
     role: 'Research Assistant',
     org: 'Health Informatics Research Lab (HIRL), Daffodil International University',
-    period: 'Jan 2025 – Present',
+    period: 'Jan 2025 – Sep 2026',
     mode: 'On-site',
     location: 'Savar, Dhaka',
     bullets: [
@@ -926,9 +926,9 @@ export const getEmail = () => `${contact.email.user}@${contact.email.domain}`;
 
 // ---- 12. SEO --------------------------------------------------------------------------------
 export const seo = {
-  homeTitle: 'Md. Mehedi Hasan Shoib — AI/ML Engineer (Generative & Agentic AI)',
+  homeTitle: 'Md. Mehedi Hasan Shoib — AI/ML Engineer & Full-Stack Developer (Generative & Agentic AI)',
   homeDescription:
-    'AI/ML engineer building RAG and multi-agent LLM systems, with published research in medical and agricultural computer vision. Based in Dhaka, Bangladesh.',
+    'AI/ML engineer and full-stack developer building RAG and multi-agent LLM systems, with published research in medical and agricultural computer vision. Based in Dhaka, Bangladesh.',
   domain: todo('production domain'), // deferred until M8: canonical, og:*, JSON-LD and sitemap need it
   caseStudyTitle: (projectName) => `${projectName} — Case study | Md. Mehedi Hasan Shoib`,
 };

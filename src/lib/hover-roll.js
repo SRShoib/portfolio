@@ -112,11 +112,18 @@ function splitIntoChars(el) {
       decorative.append(document.createTextNode(piece)); // real space/nbsp: keeps normal word wrapping
       continue;
     }
+    // Each word's letters go inside ONE nowrap box. Every letter is an inline-block, and a browser
+    // may break a line between any two inline-blocks, so without this a long label wrapped in the
+    // MIDDLE of a word on a narrow phone ("Programming Cont|est", "Mendel|ey Data"). With it, the
+    // only break opportunities left are the real spaces between words.
+    const word = document.createElement('span');
+    word.className = 'roll__word';
     for (const char of piece) {
       const roll = buildChar(char);
-      decorative.append(roll);
+      word.append(roll);
       inners.push(roll.querySelector('.roll__inner'));
     }
+    decorative.append(word);
   }
 
   const label = document.createElement('span');

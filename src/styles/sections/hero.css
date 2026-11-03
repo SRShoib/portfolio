@@ -76,6 +76,25 @@
   font-size: var(--step-1);
   font-weight: 500;
   line-height: var(--lh-snug);
+  max-width: 30rem; /* can never run toward the portrait column */
+  text-wrap: balance;
+}
+/* Two deliberate lines instead of one long string that wraps wherever it runs out of room:
+   the main roles in saffron, then a smaller muted line for the focus areas. */
+.hero__roles,
+.hero__focus {
+  display: block;
+}
+/* Each half is nowrap, so on a narrow phone the line breaks AFTER the dot rather than leaving the dot
+   stranded at the start of the second line. */
+.hero__focus span {
+  white-space: nowrap;
+}
+.hero__focus {
+  margin-top: 0.15em;
+  color: var(--muted);
+  font-size: var(--step-0);
+  font-weight: 400;
 }
 
 .hero__tagline {
@@ -491,8 +510,10 @@
 
 /* Short screens (a phone on its side, or a small phone with its toolbars showing, ~540px tall): the
    hero's buttons end only a few pixels above the bottom edge, and a full pill would sit on top of them. So
-   it shrinks to just the mouse and the four dots, tucked lower and slimmer, still in solid accent. */
-@media (max-height: 40em) {
+   it shrinks to just the mouse and the four dots, tucked lower and slimmer, still in solid accent.
+   Phone widths (under 48em) get the same slim pill even on a tall screen: an iPhone 14 Pro is 852px
+   tall, but the full 65px pill still landed on top of the hero tagline and the captions list. */
+@media (max-height: 40em), (max-width: 47.99em) {
   .scroll-cue {
     bottom: var(--space-2xs);
     gap: var(--space-xs);

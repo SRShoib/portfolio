@@ -432,6 +432,11 @@ main {
    hover-roll.js has built it: with JS off, or with reduced motion, a target is untouched plain text
    and its own :hover colour change (set per component elsewhere in this file and in
    sections/*.css) is all that happens. */
+/* One word's worth of .roll boxes (hover-roll.js). nowrap keeps a word in one piece when the line
+   wraps; the spaces between words stay plain text, so those remain the only places a line can break. */
+.roll__word {
+  white-space: nowrap; /* stays a plain inline span: an inline-block here would shift the header's baseline alignment */
+}
 .roll {
   display: inline-block;
   max-width: 100%;

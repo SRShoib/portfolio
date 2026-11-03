@@ -1,4 +1,4 @@
-// Proof stats: each number counts up from 0 once, the first time the list scrolls into view.
+// Proof stats: each number counts up from 0 every time the list scrolls into view.
 //
 // Reduced motion / no JS: this module either never runs or never touches the DOM, so the numbers
 // stay exactly as authored in the static HTML (CLAUDE.md rule 1's content-first HTML).
@@ -23,6 +23,7 @@ export function initStats() {
     let tweens = [];
 
     function run() {
+      tweens.forEach((t) => t.kill()); // a replay mid-count must not fight the previous tween
       tweens = numbers.map((el, i) =>
         countUp(el, { to: Number(el.dataset.count), duration: duration.l, ease: ease.out, delay: i * step }),
       );
@@ -31,8 +32,11 @@ export function initStats() {
     const trigger = ScrollTrigger.create({
       trigger: list,
       start: reveal.start, // 'top 85%'
-      once: true,
+      // No `once`: the count replays every time the list comes back into view. onEnter fires when
+      // scrolling down into the range, onEnterBack when scrolling up into it from below the top
+      // edge, so both directions replay it.
       onEnter: run,
+      onEnterBack: run,
     });
 
     // ScrollTrigger's onEnter is edge-triggered: it fires on the transition INTO the trigger
@@ -41,10 +45,8 @@ export function initStats() {
     // against the ScrollTrigger source (the `stateChanged` guard in the update loop): a trigger
     // created mid-range never gets that transition, so onEnter would never fire and the numbers
     // would sit at "0" forever. `progress > 0` right after creation catches exactly that case.
-    if (trigger.progress > 0) {
-      trigger.kill();
-      run();
-    }
+    // The trigger stays alive (it has to, to replay), so only the first run is started by hand.
+    if (trigger.progress > 0) run();
 
     return () => {
       trigger.kill();
