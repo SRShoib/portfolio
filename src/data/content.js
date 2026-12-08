@@ -729,7 +729,7 @@ export const timeline = [
   { when: 'Fall 2023', text: '26th place, Unlock the Algorithm (Preliminary, Slot A)' },
   { when: 'Jan 2025', text: 'Joined the Health Informatics Research Lab (HIRL) as a Research Assistant' },
   { when: '2025', text: 'Published two open image datasets in Data in Brief (cauliflower and black gram leaves)' },
-  { when: 'Jan 2026', text: 'Completed B.Sc. in CSE, CGPA 3.80 / 4.00' }, // graduation confirmed
+  { when: 'Jan 2026', text: 'Completed B.Sc. in CSE, CGPA 3.75 / 4.00' }, // graduation confirmed
   { when: 'Apr 2026', text: 'Three papers published in the BIM 2025 proceedings (Springer)' },
   { when: 'Apr 21 – Aug 12, 2026', text: 'Built YouTube Transcript RAG Chatbot' },
   { when: 'Apr 22 – Aug 13, 2026', text: 'Built Enterprise Knowledge Assistant' },
@@ -756,7 +756,7 @@ export const about = {
     school: 'Daffodil International University',
     period: 'Jan 2022 – Jan 2026',
     status: 'Completed',
-    cgpa: '3.80 / 4.00',
+    cgpa: '3.75 / 4.00',
   },
   problemSolving: {
     summary: '700+ problems solved across judges · 60+ contests including onsite',
