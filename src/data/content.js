@@ -22,7 +22,7 @@ export const identity = {
   title: 'AI/ML Engineer · Full-Stack Developer · Competitive Programmer · Generative & Agentic AI',
   tagline:
     'I build full-stack retrieval and multi-agent AI systems that ship, backed by research in medical and agricultural computer vision.', // (draft)
-  badge: 'Research Assistant @ HIRL · Open to AI/ML roles',
+  badge: 'Open to AI/ML roles · Dhaka or remote',
   location: 'Dhaka, Bangladesh',
   availability: 'Open to full-time roles, on-site Dhaka or remote.',
   portrait: {
@@ -256,10 +256,10 @@ export const projects = [
         intro: 'A separate "Evaluation gate" step',
         checks: [
           'Precision = 1.0',
-          'Recall >= 0.95',
+          'Recall ≥ 0.95',
           'Numeric accuracy = 1.0',
           'Exact-span match = 1.0',
-          'ECE <= 0.35',
+          'ECE ≤ 0.35',
           'Zero predictions on the clean control set',
         ],
       },
@@ -360,7 +360,7 @@ export const projects = [
           baseline: 'Lead-k extractive',
           compared: 'FLAN-T5-small',
           winner: 'Transformer wins',
-          margin: '+0.16-0.17 ROUGE-1',
+          margin: '+0.16–0.17 ROUGE-1',
         },
         {
           task: 'Topics',
@@ -521,7 +521,7 @@ export const publications = [
     ],
   },
   {
-    title: 'Cauliflower Leaf Diseases: A Computer Vision Dataset for Smart Agriculture',
+    title: 'Cauliflower leaf diseases: A computer vision dataset for smart agriculture',
     type: 'Dataset article',
     year: 2025,
     venue: 'Data in Brief, vol. 60, article 111594 (Elsevier)',
@@ -563,10 +563,10 @@ export const publications = [
   },
   {
     title:
-      'IDBGL: A Unique Image Dataset of Black Gram (Vigna mungo) Leaves for Disease Detection and Classification',
+      'IDBGL: A unique image dataset of black gram (Vigna mungo) leaves for disease detection and classification',
     type: 'Dataset article',
     year: 2025,
-    venue: 'Data in Brief (Elsevier)',
+    venue: 'Data in Brief, vol. 59, article 111347 (Elsevier)',
     doi: 'https://doi.org/10.1016/j.dib.2025.111347',
     // One photo per class (the dataset has five classes); the file name IS the class name, so the same
     // string is the label. The photos are 3000x4000 (3:4), and the leaves are tall (up to 9%-93% of the
@@ -607,7 +607,7 @@ export const publications = [
     title: 'RoseLeafInsight: A high-resolution image dataset for rose leaf disease recognition',
     type: 'Dataset article',
     year: 2025,
-    venue: 'Data in Brief (Elsevier)',
+    venue: 'Data in Brief, vol. 62, article 111968 (Elsevier)',
     doi: 'https://doi.org/10.1016/j.dib.2025.111968',
     // No abstract was provided, so no `note` line: nothing is described that CONTENT.md does not say.
     // Four sample leaves, one per class, named by class (spaces in the file names are handled by the
@@ -728,7 +728,7 @@ export const timeline = [
   { when: 'Fall 2022', text: '18th place, DIU Take-Off Programming Contest (Final)' },
   { when: 'Fall 2023', text: '26th place, Unlock the Algorithm (Preliminary, Slot A)' },
   { when: 'Jan 2025', text: 'Joined the Health Informatics Research Lab (HIRL) as a Research Assistant' },
-  { when: '2025', text: 'Published two open image datasets in Data in Brief (cauliflower and black gram leaves)' },
+  { when: '2025', text: 'Published three open image datasets in Data in Brief (cauliflower, black gram and rose leaves)' },
   { when: 'Jan 2026', text: 'Completed B.Sc. in CSE, CGPA 3.75 / 4.00' }, // graduation confirmed
   { when: 'Apr 2026', text: 'Three papers published in the BIM 2025 proceedings (Springer)' },
   { when: 'Apr 21 – Aug 12, 2026', text: 'Built YouTube Transcript RAG Chatbot' },
@@ -746,8 +746,8 @@ export const about = {
     mode: 'On-site',
     location: 'Savar, Dhaka',
     bullets: [
-      'Research on medical imaging in healthcare and agricultural image data in agriculture',
-      'Build custom ML and deep learning models for computer vision and write research papers',
+      'Researched medical imaging in healthcare and agricultural image data in agriculture',
+      'Built custom ML and deep learning models for computer vision and wrote research papers',
       'Co-authored eight publications: three conference papers and five datasets',
     ],
   },
@@ -809,6 +809,7 @@ export const about = {
         'LangServe',
         'LangSmith',
         'n8n',
+        'Ollama',
         'prompt engineering',
         'tool calling',
         'structured output',
@@ -869,7 +870,7 @@ export const about = {
       items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'HTML/CSS', 'Streamlit'],
     },
     { group: 'DevOps', items: ['Docker', 'Git', 'GitHub Actions', 'CI/CD'] },
-    { group: 'Languages', items: ['Python', 'C', 'C++', 'Java', 'JavaScript', 'SQL'] },
+    { group: 'Languages', items: ['Python', 'C', 'C++', 'Java', 'JavaScript', 'PHP', 'SQL'] },
   ],
 };
 
